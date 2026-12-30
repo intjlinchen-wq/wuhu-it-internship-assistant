@@ -1,0 +1,57 @@
+{
+  "platform": "Coze.com",
+  "workspace": "AI Career Lab",
+  "agent_name": "芜湖IT实习岗位匹配助手",
+  "agent_id": "7724982706267029509",
+  "space_id": "7724984977523851269",
+  "public_url": "https://www.coze.com/store/agent/7724982706267029509?bot_id=true",
+  "published_at_local": "2026-12-30 16:22 Asia/Shanghai",
+  "publish_channel": "Coze Agent Store",
+  "publish_status": "Success",
+  "published_version_changelog": "v1.0 首发：芜湖IT实习岗位库（11条真实岗位快照、10个检索分段）；v3系统提示词强化硬门槛、防幻觉与薪资边界；GPT-4o；完成多轮真实测试并记录改进。公开演示启用用户消息计费（用户自付Coze积分）。",
+  "model": {
+    "name": "GPT-4o",
+    "generation_diversity": "Precise",
+    "temperature": 0.1,
+    "top_p": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "context_rounds": 3,
+    "response_max_length": 2048,
+    "output_format": "Text"
+  },
+  "knowledge": {
+    "name": "芜湖IT实习岗位库",
+    "knowledge_base_id": "7721907805041246261",
+    "document_name": "芜湖IT实习岗位库-2026-12-30快照（10段版）",
+    "source_file": "data/knowledge_base.txt",
+    "snapshot_date": "2026-12-30",
+    "jobs_count": 11,
+    "hash_markers": 10,
+    "coze_reported_segments": 11,
+    "segmentation_strategy": "Custom",
+    "segment_identifier": "###",
+    "max_segment_length": 1200,
+    "overlap_percent": 0,
+    "recall": {
+      "call_method": "Auto-call",
+      "search_strategy": "Hybrid",
+      "maximum_recalls": 10,
+      "minimum_matching_degree": 0.25,
+      "query_rewriting": true,
+      "result_reranking": true,
+      "max_tokens": 8192
+    }
+  },
+  "billing": {
+    "user_message_billing": true,
+    "meaning": "公开消息由访客承担Coze积分成本；余额耗尽时按平台规则计费。发布提交时用户消息计费已开启。"
+  },
+  "system_prompt_file": "prompts/system_prompt.md",
+  "system_prompt_version": "v3",
+  "status_notes": [
+    "公开商店页面HTTP 200且实际打开可见标题、作者、Published on 2026-12-30 16:22、开场白、开场问题和功能描述。",
+    "作者自己的免费日额度在公开页冒烟时已不足，公开页收到Coze积分耗尽提示；未取得匿名访客自带积分回复的证据。",
+    "最终v3配置在Coze Preview & Debug中完成真实回归，证据见tests/；预览和公开页的额度表现应区分陈述。"
+  ]
+}
